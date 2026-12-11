@@ -1,0 +1,16 @@
+{
+  "data_version": 1,
+  "download_date": "2026-12-08",
+  "license": "ODbL",
+  "source": "OpenStreetMap via OSMnx",
+  "bbox": [
+    45.4,
+    -75.72,
+    45.43,
+    -75.68
+  ],
+  "nodes": 802,
+  "edges": 1919,
+  "degree2_removed": 12,
+  "attribution": "Map data (c) OpenStreetMap contributors, available under the Open Database License."
+}

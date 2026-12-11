@@ -1,0 +1,418 @@
+{
+  "data_version": 1,
+  "seed": 3004,
+  "quick": false,
+  "n_test": 100,
+  "pi0": 0.07998910761613516,
+  "map": {
+    "data_version": 1,
+    "download_date": "2026-12-08",
+    "license": "ODbL",
+    "source": "OpenStreetMap via OSMnx",
+    "bbox": [
+      45.4,
+      -75.72,
+      45.43,
+      -75.68
+    ],
+    "nodes": 802,
+    "edges": 1919,
+    "degree2_removed": 12,
+    "attribution": "Map data (c) OpenStreetMap contributors, available under the Open Database License."
+  },
+  "frozen_parameters": {
+    "independent": {
+      "lambda": 2.0,
+      "theta": 0.5
+    },
+    "correlated": {
+      "lambda": 0.0,
+      "theta": 0.5
+    }
+  },
+  "validation_grid": {
+    "independent": [
+      {
+        "policy": "independent",
+        "lambda": 0.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.77,
+        "mean_regret_s": 7.711967197255458,
+        "mean_nodes_expanded": 354.5,
+        "mean_replans": 2.44
+      },
+      {
+        "policy": "independent",
+        "lambda": 0.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.77,
+        "mean_regret_s": 7.711967197255458,
+        "mean_nodes_expanded": 354.5,
+        "mean_replans": 2.44
+      },
+      {
+        "policy": "independent",
+        "lambda": 1.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.77,
+        "mean_regret_s": 7.710045810216268,
+        "mean_nodes_expanded": 418.28,
+        "mean_replans": 2.46
+      },
+      {
+        "policy": "independent",
+        "lambda": 1.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.77,
+        "mean_regret_s": 7.710045810216268,
+        "mean_nodes_expanded": 418.28,
+        "mean_replans": 2.46
+      },
+      {
+        "policy": "independent",
+        "lambda": 2.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.78,
+        "mean_regret_s": 7.646678271008553,
+        "mean_nodes_expanded": 470.76,
+        "mean_replans": 2.45
+      },
+      {
+        "policy": "independent",
+        "lambda": 2.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.78,
+        "mean_regret_s": 7.646678271008553,
+        "mean_nodes_expanded": 470.76,
+        "mean_replans": 2.45
+      }
+    ],
+    "correlated": [
+      {
+        "policy": "correlated",
+        "lambda": 0.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 3.9757285467682117,
+        "mean_nodes_expanded": 355.69,
+        "mean_replans": 1.86
+      },
+      {
+        "policy": "correlated",
+        "lambda": 0.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 3.9757285467682117,
+        "mean_nodes_expanded": 355.69,
+        "mean_replans": 1.86
+      },
+      {
+        "policy": "correlated",
+        "lambda": 1.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 5.254853268688862,
+        "mean_nodes_expanded": 418.72,
+        "mean_replans": 1.87
+      },
+      {
+        "policy": "correlated",
+        "lambda": 1.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 5.254853268688862,
+        "mean_nodes_expanded": 418.72,
+        "mean_replans": 1.87
+      },
+      {
+        "policy": "correlated",
+        "lambda": 2.0,
+        "theta": 0.5,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 4.496100473416404,
+        "mean_nodes_expanded": 453.55,
+        "mean_replans": 1.81
+      },
+      {
+        "policy": "correlated",
+        "lambda": 2.0,
+        "theta": 0.9,
+        "n": 100,
+        "on_time_rate": 0.82,
+        "mean_regret_s": 4.496100473416404,
+        "mean_nodes_expanded": 453.55,
+        "mean_replans": 1.81
+      }
+    ]
+  },
+  "omniscient": {
+    "n": 100,
+    "on_time_rate": 0.77,
+    "mean_regret_s": -0.15395897694100996,
+    "mean_nodes_expanded": 262.84,
+    "mean_replans": 1.0
+  },
+  "policies": [
+    {
+      "name": "static",
+      "n": 100,
+      "on_time_rate": 0.65,
+      "mean_regret_s": 13.337182710232323,
+      "mean_nodes_expanded": 218.77,
+      "mean_replans": 1.0
+    },
+    {
+      "name": "reactive",
+      "n": 100,
+      "on_time_rate": 0.73,
+      "mean_regret_s": 2.619185774129038,
+      "mean_nodes_expanded": 381.79,
+      "mean_replans": 2.88
+    },
+    {
+      "name": "independent",
+      "n": 100,
+      "on_time_rate": 0.71,
+      "mean_regret_s": 5.564677128957003,
+      "mean_nodes_expanded": 518.08,
+      "mean_replans": 3.01,
+      "lambda": 2.0,
+      "theta": 0.5
+    },
+    {
+      "name": "correlated",
+      "n": 100,
+      "on_time_rate": 0.73,
+      "mean_regret_s": 2.385507595895728,
+      "mean_nodes_expanded": 370.94,
+      "mean_replans": 2.33,
+      "lambda": 0.0,
+      "theta": 0.5
+    }
+  ],
+  "gaps": {
+    "correlated_minus_reactive_on_time": 0.0,
+    "correlated_minus_reactive_regret_s": -0.23367817823331016,
+    "correlated_minus_independent_on_time": 0.020000000000000018,
+    "correlated_minus_independent_regret_s": -3.179169533061275
+  },
+  "reachable_n": 78,
+  "reachable_policies": [
+    {
+      "name": "static",
+      "n": 78,
+      "on_time_rate": 0.8333333333333334,
+      "mean_regret_s": 17.09895219260554,
+      "mean_nodes_expanded": 224.02564102564102,
+      "mean_replans": 1.0
+    },
+    {
+      "name": "reactive",
+      "n": 78,
+      "on_time_rate": 0.9358974358974359,
+      "mean_regret_s": 3.357930479652613,
+      "mean_nodes_expanded": 298.0128205128205,
+      "mean_replans": 2.2564102564102564
+    },
+    {
+      "name": "independent",
+      "n": 78,
+      "on_time_rate": 0.9102564102564102,
+      "mean_regret_s": 7.134201447380773,
+      "mean_nodes_expanded": 420.20512820512823,
+      "mean_replans": 2.3974358974358974,
+      "lambda": 2.0,
+      "theta": 0.5
+    },
+    {
+      "name": "correlated",
+      "n": 78,
+      "on_time_rate": 0.9358974358974359,
+      "mean_regret_s": 3.0583430716611897,
+      "mean_nodes_expanded": 298.96153846153845,
+      "mean_replans": 2.1923076923076925,
+      "lambda": 0.0,
+      "theta": 0.5
+    }
+  ],
+  "reachable_gaps": {
+    "correlated_minus_reactive_on_time": 0.0,
+    "correlated_minus_reactive_regret_s": -0.29958740799142314,
+    "correlated_minus_independent_on_time": 0.02564102564102566,
+    "correlated_minus_independent_regret_s": -4.075858375719584
+  },
+  "breakdown": {
+    "reactive": {
+      "closure_type": {
+        "nothing": {
+          "n": 33,
+          "on_time_rate": 1.0,
+          "mean_regret_s": 0.0
+        },
+        "single": {
+          "n": 33,
+          "on_time_rate": 0.6363636363636364,
+          "mean_regret_s": 3.396391464388552
+        },
+        "pair": {
+          "n": 34,
+          "on_time_rate": 0.5588235294117647,
+          "mean_regret_s": 4.40698997317887
+        }
+      },
+      "slack": {
+        "1.25": {
+          "n": 50,
+          "on_time_rate": 0.68,
+          "mean_regret_s": 1.8927087622223109
+        },
+        "1.6": {
+          "n": 50,
+          "on_time_rate": 0.78,
+          "mean_regret_s": 3.3456627860357653
+        }
+      },
+      "radius_m": {
+        "100.0": {
+          "n": 50,
+          "on_time_rate": 0.72,
+          "mean_regret_s": 3.0724428854678583
+        },
+        "200.0": {
+          "n": 50,
+          "on_time_rate": 0.74,
+          "mean_regret_s": 2.165928662790218
+        }
+      }
+    },
+    "independent": {
+      "closure_type": {
+        "nothing": {
+          "n": 33,
+          "on_time_rate": 1.0,
+          "mean_regret_s": 0.14385605614764807
+        },
+        "single": {
+          "n": 33,
+          "on_time_rate": 0.6363636363636364,
+          "mean_regret_s": 4.0136973163243015
+        },
+        "pair": {
+          "n": 34,
+          "on_time_rate": 0.5,
+          "mean_regret_s": 12.331425047180174
+        }
+      },
+      "slack": {
+        "1.25": {
+          "n": 50,
+          "on_time_rate": 0.68,
+          "mean_regret_s": 2.268237606938517
+        },
+        "1.6": {
+          "n": 50,
+          "on_time_rate": 0.74,
+          "mean_regret_s": 8.86111665097549
+        }
+      },
+      "radius_m": {
+        "100.0": {
+          "n": 50,
+          "on_time_rate": 0.7,
+          "mean_regret_s": 6.588229443676007
+        },
+        "200.0": {
+          "n": 50,
+          "on_time_rate": 0.72,
+          "mean_regret_s": 4.541124814237998
+        }
+      }
+    },
+    "correlated": {
+      "closure_type": {
+        "nothing": {
+          "n": 33,
+          "on_time_rate": 1.0,
+          "mean_regret_s": 0.0
+        },
+        "single": {
+          "n": 33,
+          "on_time_rate": 0.6363636363636364,
+          "mean_regret_s": 3.396391464388552
+        },
+        "pair": {
+          "n": 34,
+          "on_time_rate": 0.5588235294117647,
+          "mean_regret_s": 3.719701213669135
+        }
+      },
+      "slack": {
+        "1.25": {
+          "n": 50,
+          "on_time_rate": 0.68,
+          "mean_regret_s": 1.8927087622223109
+        },
+        "1.6": {
+          "n": 50,
+          "on_time_rate": 0.78,
+          "mean_regret_s": 2.878306429569145
+        }
+      },
+      "radius_m": {
+        "100.0": {
+          "n": 50,
+          "on_time_rate": 0.72,
+          "mean_regret_s": 3.0724428854678583
+        },
+        "200.0": {
+          "n": 50,
+          "on_time_rate": 0.74,
+          "mean_regret_s": 1.698572306323598
+        }
+      }
+    }
+  },
+  "parameter_grid": {
+    "lambda": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "theta": [
+      0.5,
+      0.9
+    ]
+  },
+  "demos": {
+    "diverts": {
+      "test_index": 96,
+      "episode_id": 283,
+      "closed_zones": [
+        1,
+        6
+      ],
+      "reactive_time_s": 369.0906603208797,
+      "correlated_time_s": 345.7228424975487
+    },
+    "same_route": {
+      "test_index": 35,
+      "episode_id": 106,
+      "closed_zones": [
+        15
+      ],
+      "reactive_time_s": 242.75531402787342,
+      "correlated_time_s": 242.75531402787342
+    }
+  }
+}
